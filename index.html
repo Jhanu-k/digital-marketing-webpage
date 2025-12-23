@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Digital Marketing Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h2>DM Agency</h2>
+    <button onclick="scrollToForm()">Free Consultation</button>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Boost Your Online Presence</h1>
+    <p>Smart digital solutions to grow your brand</p>
+    <button onclick="scrollToForm()">Get Started</button>
+</section>
+
+<!-- Services -->
+<section class="services">
+    <h2>What We Offer</h2>
+    <div class="service-box">
+        <h3>SEO Services</h3>
+        <p>Improve search engine rankings</p>
+    </div>
+    <div class="service-box">
+        <h3>Social Media</h3>
+        <p>Grow audience engagement</p>
+    </div>
+    <div class="service-box">
+        <h3>Email Marketing</h3>
+        <p>Reach customers directly</p>
+    </div>
+</section>
+
+<!-- Contact Form -->
+<section id="lead-form">
+    <h2>Contact Us</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email Address">
+        <input type="text" id="phone" placeholder="Phone Number">
+        <button type="submit">Submit</button>
+    </form>
+    <p id="message"></p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 Digital Marketing Agency</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

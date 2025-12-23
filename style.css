@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+nav {
+    background-color: #1e272e;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav button {
+    padding: 8px 15px;
+    background-color: #ff9f1a;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #0984e3, #00cec9);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background-color: #fdcb6e;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Services */
+.services {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f5f6fa;
+}
+
+.services h2 {
+    margin-bottom: 30px;
+}
+
+.service-box {
+    display: inline-block;
+    width: 260px;
+    margin: 15px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* Form */
+#lead-form {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#lead-form input {
+    display: block;
+    width: 260px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+#lead-form button {
+    padding: 10px 25px;
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #1e272e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .service-box {
+        width: 90%;
+    }
+}
